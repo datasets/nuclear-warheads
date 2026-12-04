@@ -11,6 +11,8 @@ import { drawCharts } from "./charts.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FIRST_YEAR = 1945;
+// Last year already published: a refresh whose latest year is earlier is a truncated or broken download.
+const MIN_LAST_YEAR = 2026;
 const COUNTRIES = {
   "United States": "USA", Russia: "RUS", "United Kingdom": "GBR", France: "FRA", China: "CHN",
   India: "IND", Pakistan: "PAK", Israel: "ISR", "North Korea": "PRK", "South Africa": "ZAF",
@@ -35,6 +37,7 @@ for (const r of records) {
 const entities = ["World", ...Object.keys(COUNTRIES)];
 for (const e of entities) if (!by.has(e)) fail(`missing entity ${e}`);
 const lastYear = Math.max(...by.get("World").keys());
+if (lastYear < MIN_LAST_YEAR) fail(`latest year ${lastYear} is before the last published year ${MIN_LAST_YEAR}`);
 const years = Array.from({ length: lastYear - FIRST_YEAR + 1 }, (_, i) => FIRST_YEAR + i);
 for (const e of entities) {
   const m = by.get(e);

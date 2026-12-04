@@ -1,7 +1,8 @@
 # Re-fetches the FAS nuclear warhead estimates from Our World in Data and rebuilds
 # data/*.csv and charts/*.svg. FAS updates about once a year; this runs monthly
-# (9th, UTC) and commits only when the data changed. The build fails, and
-# nothing is committed, if the source's shape changes.
+# (9th, UTC). When the data changed it pushes a review branch and opens an
+# issue instead of committing to main. The build fails, and nothing is pushed,
+# if the source's shape changes or the series gets shorter.
 name: update
 on:
   schedule:
@@ -9,6 +10,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: update
   cancel-in-progress: false
@@ -24,14 +26,22 @@ jobs:
         run: node scripts/fetch.mjs
       - name: Build CSVs and charts
         run: node scripts/build.mjs
-      - name: Commit if the data changed
+      - name: If the data changed, push a review branch and open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- data/; then
-            echo "Data unchanged; nothing to commit"
+            echo "Data unchanged; nothing to do"
             exit 0
           fi
+          # The README and datapackage.json quote dated figures from the 2026 update,
+          # so new data waits on a branch for review instead of going straight to main.
+          branch="refresh/$(date -u +%Y-%m-%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
           git add data/ charts/ archive/
-          git commit -m "Update nuclear warhead estimates from FAS via OWID (to $(tail -n 1 data/world-total.csv | cut -d, -f1))"
-          git push
+          git commit -m "Rebuild from new FAS estimates via OWID (to $(tail -n 1 data/world-total.csv | cut -d, -f1))"
+          git push origin "$branch"
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          gh issue create --title "New FAS nuclear warhead estimates on $branch" --body "The monthly refresh found changed data from Our World in Data (FAS estimates) and pushed it to \`$branch\`. Before merging: update README.md (intro, What stands out, caveats), the datapackage.json title and description, MIN_LAST_YEAR and the FAS cross-check year in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"

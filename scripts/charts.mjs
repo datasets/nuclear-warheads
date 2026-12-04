@@ -94,7 +94,7 @@ ${STYLE}
 <text class="ink2 sub" x="24" y="50">Estimated warheads available for use. ${rows[0][0]} and the ${rows[1][0]} hold ${share}% of the ${fmt(total)}.</text>
 <line class="base" x1="${m.l}" x2="${m.l}" y1="${m.t - 6}" y2="${yEnd + 6}"/>
 ${body}
-<text class="muted note" x="24" y="${H - 44}">Excludes retired warheads awaiting dismantlement.${dropped.includes("South Africa") ? " South Africa built six warheads and dismantled them (none since 1990)." : ""}</text>
+<text class="muted note" x="24" y="${H - 44}">Excludes retired warheads awaiting dismantlement.${dropped.includes("South Africa") ? " South Africa built six warheads and dismantled them (estimated stockpile zero from 1990)." : ""}</text>
 <text class="muted note" x="24" y="${H - 28}">Source: Federation of American Scientists (Kristensen, Korda et al.), via Our World in Data. All figures are estimates.</text>
 <text class="muted note" x="24" y="${H - 12}">datahub.io/core/nuclear-warheads</text>
 </svg>

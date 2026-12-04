@@ -5,7 +5,7 @@ Claims (README intro, "What stands out", Data, Caveats; PACK.md; the two charts 
 - 2026: world total inventory 12,187; military stockpiles sum 9,745.
 - World total peak: 70,374 in 1986; 2026 is 83% lower (1 - 12,187/70,374 = 82.7%).
 - US + Russia 2026 stockpiles: 3,700 + 4,400 = 8,100, 83% of 9,745 (83.1%).
-- "Almost all of that cut came from the United States and Russia": US stockpile 23,317 (1986) to 3,700; Russia 40,159 (1986) to 4,400: together -55,376 against a world-total fall of 58,187 (95%).
+- US and Russian military stockpiles together fell by 55,376 from 1986 to 2026 (US 23,317 to 3,700; Russia 40,159 to 4,400).
 - Stockpile sum 9,272 in 2017 is the lowest since 1958 (1958: 8,268); 9,745 in 2026.
 - China 260 (2016) to 620 (2026); India 120 to 190; Pakistan 130 to 170; North Korea 5 to 60.
 - World total 12,121 (2024) to 12,241 (2025): the only year-on-year rise after 1986.
