@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" width="720" height="410" role="img" aria-labelledby="t d">
+<title id="t">Nuclear warheads in military stockpiles by country, 2026</title>
+<desc id="d">Bar chart of estimated military stockpiles in 2026, largest first: Russia 4,400, United States 3,700, China 620, France 290, United Kingdom 225, India 190, Pakistan 170, Israel 90, North Korea 60. Together 9,745; Russia and United States hold 83%.</desc>
+<style>
+  .surface{fill:#fcfcfb} .ink{fill:#0b0b0b} .ink2{fill:#52514e} .muted{fill:#898781}
+  .grid{stroke:#e1e0d9;stroke-width:1} .base{stroke:#c3c2b7;stroke-width:1}
+  .series{stroke:#2a78d6} .fill{fill:#2a78d6} .wash{fill:#2a78d6;fill-opacity:.1}
+  .dotring{stroke:#fcfcfb}
+  text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+  .title{font-size:17px;font-weight:600} .sub{font-size:13px} .tick{font-size:11.5px;font-variant-numeric:tabular-nums}
+  .lab{font-size:12.5px} .val{font-size:12.5px;font-weight:600} .note{font-size:11px}
+  @media (prefers-color-scheme: dark){
+    .surface{fill:#1a1a19} .ink{fill:#f0efec} .ink2{fill:#c3c2b7}
+    .grid{stroke:#2c2c2a} .base{stroke:#383835}
+    .series{stroke:#3987e5} .fill{fill:#3987e5} .wash{fill:#3987e5;fill-opacity:.14} .dotring{stroke:#1a1a19}
+  }
+</style>
+<rect class="surface" width="720" height="410" rx="8"/>
+<text class="ink title" x="24" y="30">Who has nuclear weapons: military stockpiles, 2026</text>
+<text class="ink2 sub" x="24" y="50">Estimated warheads available for use. Russia and the United States hold 83% of the 9,745.</text>
+<line class="base" x1="128" x2="128" y1="68" y2="338"/>
+<text class="ink2 lab" x="118" y="87" text-anchor="end">Russia</text>
+<path class="fill" d="M128,74H646.0Q650.0,74 650.0,78V88Q650.0,92 646.0,92H128Z"/>
+<text class="ink val" x="658" y="87">4,400</text>
+<text class="ink2 lab" x="118" y="117" text-anchor="end">United States</text>
+<path class="fill" d="M128,104H563.0Q567.0,104 567.0,108V118Q567.0,122 563.0,122H128Z"/>
+<text class="ink val" x="574.9545454545455" y="117">3,700</text>
+<text class="ink2 lab" x="118" y="147" text-anchor="end">China</text>
+<path class="fill" d="M128,134H197.6Q201.6,134 201.6,138V148Q201.6,152 197.6,152H128Z"/>
+<text class="ink val" x="209.55454545454546" y="147">620</text>
+<text class="ink2 lab" x="118" y="177" text-anchor="end">France</text>
+<path class="fill" d="M128,164H158.4Q162.4,164 162.4,168V178Q162.4,182 158.4,182H128Z"/>
+<text class="ink val" x="170.40454545454546" y="177">290</text>
+<text class="ink2 lab" x="118" y="207" text-anchor="end">United Kingdom</text>
+<path class="fill" d="M128,194H150.7Q154.7,194 154.7,198V208Q154.7,212 150.7,212H128Z"/>
+<text class="ink val" x="162.6931818181818" y="207">225</text>
+<text class="ink2 lab" x="118" y="237" text-anchor="end">India</text>
+<path class="fill" d="M128,224H146.5Q150.5,224 150.5,228V238Q150.5,242 146.5,242H128Z"/>
+<text class="ink val" x="158.54090909090908" y="237">190</text>
+<text class="ink2 lab" x="118" y="267" text-anchor="end">Pakistan</text>
+<path class="fill" d="M128,254H144.2Q148.2,254 148.2,258V268Q148.2,272 144.2,272H128Z"/>
+<text class="ink val" x="156.1681818181818" y="267">170</text>
+<text class="ink2 lab" x="118" y="297" text-anchor="end">Israel</text>
+<path class="fill" d="M128,284H134.7Q138.7,284 138.7,288V298Q138.7,302 134.7,302H128Z"/>
+<text class="ink val" x="146.67727272727274" y="297">90</text>
+<text class="ink2 lab" x="118" y="327" text-anchor="end">North Korea</text>
+<path class="fill" d="M128,314H131.6Q135.1,314 135.1,317.5590909090909V328.4409090909091Q135.1,332 131.6,332H128Z"/>
+<text class="ink val" x="143.11818181818182" y="327">60</text>
+<text class="muted note" x="24" y="366">Excludes retired warheads awaiting dismantlement. South Africa built six warheads and dismantled them (none since 1990).</text>
+<text class="muted note" x="24" y="382">Source: Federation of American Scientists (Kristensen, Korda et al.), via Our World in Data. All figures are estimates.</text>
+<text class="muted note" x="24" y="398">datahub.io/core/nuclear-warheads</text>
+</svg>

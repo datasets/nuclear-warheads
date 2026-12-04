@@ -1,0 +1,821 @@
+year,country,iso3,warheads
+1945,United States,USA,2
+1945,Russia,RUS,0
+1945,United Kingdom,GBR,0
+1945,France,FRA,0
+1945,China,CHN,0
+1945,India,IND,0
+1945,Pakistan,PAK,0
+1945,Israel,ISR,0
+1945,North Korea,PRK,0
+1945,South Africa,ZAF,0
+1946,United States,USA,9
+1946,Russia,RUS,0
+1946,United Kingdom,GBR,0
+1946,France,FRA,0
+1946,China,CHN,0
+1946,India,IND,0
+1946,Pakistan,PAK,0
+1946,Israel,ISR,0
+1946,North Korea,PRK,0
+1946,South Africa,ZAF,0
+1947,United States,USA,13
+1947,Russia,RUS,0
+1947,United Kingdom,GBR,0
+1947,France,FRA,0
+1947,China,CHN,0
+1947,India,IND,0
+1947,Pakistan,PAK,0
+1947,Israel,ISR,0
+1947,North Korea,PRK,0
+1947,South Africa,ZAF,0
+1948,United States,USA,50
+1948,Russia,RUS,0
+1948,United Kingdom,GBR,0
+1948,France,FRA,0
+1948,China,CHN,0
+1948,India,IND,0
+1948,Pakistan,PAK,0
+1948,Israel,ISR,0
+1948,North Korea,PRK,0
+1948,South Africa,ZAF,0
+1949,United States,USA,170
+1949,Russia,RUS,1
+1949,United Kingdom,GBR,0
+1949,France,FRA,0
+1949,China,CHN,0
+1949,India,IND,0
+1949,Pakistan,PAK,0
+1949,Israel,ISR,0
+1949,North Korea,PRK,0
+1949,South Africa,ZAF,0
+1950,United States,USA,299
+1950,Russia,RUS,5
+1950,United Kingdom,GBR,0
+1950,France,FRA,0
+1950,China,CHN,0
+1950,India,IND,0
+1950,Pakistan,PAK,0
+1950,Israel,ISR,0
+1950,North Korea,PRK,0
+1950,South Africa,ZAF,0
+1951,United States,USA,438
+1951,Russia,RUS,25
+1951,United Kingdom,GBR,0
+1951,France,FRA,0
+1951,China,CHN,0
+1951,India,IND,0
+1951,Pakistan,PAK,0
+1951,Israel,ISR,0
+1951,North Korea,PRK,0
+1951,South Africa,ZAF,0
+1952,United States,USA,841
+1952,Russia,RUS,50
+1952,United Kingdom,GBR,0
+1952,France,FRA,0
+1952,China,CHN,0
+1952,India,IND,0
+1952,Pakistan,PAK,0
+1952,Israel,ISR,0
+1952,North Korea,PRK,0
+1952,South Africa,ZAF,0
+1953,United States,USA,1169
+1953,Russia,RUS,120
+1953,United Kingdom,GBR,1
+1953,France,FRA,0
+1953,China,CHN,0
+1953,India,IND,0
+1953,Pakistan,PAK,0
+1953,Israel,ISR,0
+1953,North Korea,PRK,0
+1953,South Africa,ZAF,0
+1954,United States,USA,1703
+1954,Russia,RUS,150
+1954,United Kingdom,GBR,5
+1954,France,FRA,0
+1954,China,CHN,0
+1954,India,IND,0
+1954,Pakistan,PAK,0
+1954,Israel,ISR,0
+1954,North Korea,PRK,0
+1954,South Africa,ZAF,0
+1955,United States,USA,2422
+1955,Russia,RUS,200
+1955,United Kingdom,GBR,10
+1955,France,FRA,0
+1955,China,CHN,0
+1955,India,IND,0
+1955,Pakistan,PAK,0
+1955,Israel,ISR,0
+1955,North Korea,PRK,0
+1955,South Africa,ZAF,0
+1956,United States,USA,3692
+1956,Russia,RUS,426
+1956,United Kingdom,GBR,50
+1956,France,FRA,0
+1956,China,CHN,0
+1956,India,IND,0
+1956,Pakistan,PAK,0
+1956,Israel,ISR,0
+1956,North Korea,PRK,0
+1956,South Africa,ZAF,0
+1957,United States,USA,5543
+1957,Russia,RUS,660
+1957,United Kingdom,GBR,58
+1957,France,FRA,0
+1957,China,CHN,0
+1957,India,IND,0
+1957,Pakistan,PAK,0
+1957,Israel,ISR,0
+1957,North Korea,PRK,0
+1957,South Africa,ZAF,0
+1958,United States,USA,7345
+1958,Russia,RUS,863
+1958,United Kingdom,GBR,60
+1958,France,FRA,0
+1958,China,CHN,0
+1958,India,IND,0
+1958,Pakistan,PAK,0
+1958,Israel,ISR,0
+1958,North Korea,PRK,0
+1958,South Africa,ZAF,0
+1959,United States,USA,12298
+1959,Russia,RUS,1048
+1959,United Kingdom,GBR,78
+1959,France,FRA,0
+1959,China,CHN,0
+1959,India,IND,0
+1959,Pakistan,PAK,0
+1959,Israel,ISR,0
+1959,North Korea,PRK,0
+1959,South Africa,ZAF,0
+1960,United States,USA,18638
+1960,Russia,RUS,1627
+1960,United Kingdom,GBR,105
+1960,France,FRA,0
+1960,China,CHN,0
+1960,India,IND,0
+1960,Pakistan,PAK,0
+1960,Israel,ISR,0
+1960,North Korea,PRK,0
+1960,South Africa,ZAF,0
+1961,United States,USA,22229
+1961,Russia,RUS,2492
+1961,United Kingdom,GBR,155
+1961,France,FRA,0
+1961,China,CHN,0
+1961,India,IND,0
+1961,Pakistan,PAK,0
+1961,Israel,ISR,0
+1961,North Korea,PRK,0
+1961,South Africa,ZAF,0
+1962,United States,USA,25540
+1962,Russia,RUS,3346
+1962,United Kingdom,GBR,211
+1962,France,FRA,0
+1962,China,CHN,0
+1962,India,IND,0
+1962,Pakistan,PAK,0
+1962,Israel,ISR,0
+1962,North Korea,PRK,0
+1962,South Africa,ZAF,0
+1963,United States,USA,28133
+1963,Russia,RUS,4259
+1963,United Kingdom,GBR,256
+1963,France,FRA,0
+1963,China,CHN,0
+1963,India,IND,0
+1963,Pakistan,PAK,0
+1963,Israel,ISR,0
+1963,North Korea,PRK,0
+1963,South Africa,ZAF,0
+1964,United States,USA,29463
+1964,Russia,RUS,5242
+1964,United Kingdom,GBR,271
+1964,France,FRA,4
+1964,China,CHN,1
+1964,India,IND,0
+1964,Pakistan,PAK,0
+1964,Israel,ISR,0
+1964,North Korea,PRK,0
+1964,South Africa,ZAF,0
+1965,United States,USA,31139
+1965,Russia,RUS,6144
+1965,United Kingdom,GBR,271
+1965,France,FRA,32
+1965,China,CHN,5
+1965,India,IND,0
+1965,Pakistan,PAK,0
+1965,Israel,ISR,0
+1965,North Korea,PRK,0
+1965,South Africa,ZAF,0
+1966,United States,USA,31175
+1966,Russia,RUS,7091
+1966,United Kingdom,GBR,281
+1966,France,FRA,36
+1966,China,CHN,20
+1966,India,IND,0
+1966,Pakistan,PAK,0
+1966,Israel,ISR,0
+1966,North Korea,PRK,0
+1966,South Africa,ZAF,0
+1967,United States,USA,31255
+1967,Russia,RUS,8400
+1967,United Kingdom,GBR,355
+1967,France,FRA,36
+1967,China,CHN,25
+1967,India,IND,0
+1967,Pakistan,PAK,0
+1967,Israel,ISR,2
+1967,North Korea,PRK,0
+1967,South Africa,ZAF,0
+1968,United States,USA,29561
+1968,Russia,RUS,9490
+1968,United Kingdom,GBR,317
+1968,France,FRA,36
+1968,China,CHN,35
+1968,India,IND,0
+1968,Pakistan,PAK,0
+1968,Israel,ISR,4
+1968,North Korea,PRK,0
+1968,South Africa,ZAF,0
+1969,United States,USA,27552
+1969,Russia,RUS,10671
+1969,United Kingdom,GBR,306
+1969,France,FRA,36
+1969,China,CHN,50
+1969,India,IND,0
+1969,Pakistan,PAK,0
+1969,Israel,ISR,6
+1969,North Korea,PRK,0
+1969,South Africa,ZAF,0
+1970,United States,USA,26008
+1970,Russia,RUS,11736
+1970,United Kingdom,GBR,375
+1970,France,FRA,36
+1970,China,CHN,75
+1970,India,IND,0
+1970,Pakistan,PAK,0
+1970,Israel,ISR,8
+1970,North Korea,PRK,0
+1970,South Africa,ZAF,0
+1971,United States,USA,25830
+1971,Russia,RUS,13279
+1971,United Kingdom,GBR,412
+1971,France,FRA,45
+1971,China,CHN,100
+1971,India,IND,0
+1971,Pakistan,PAK,0
+1971,Israel,ISR,11
+1971,North Korea,PRK,0
+1971,South Africa,ZAF,0
+1972,United States,USA,26516
+1972,Russia,RUS,14600
+1972,United Kingdom,GBR,423
+1972,France,FRA,70
+1972,China,CHN,130
+1972,India,IND,0
+1972,Pakistan,PAK,0
+1972,Israel,ISR,13
+1972,North Korea,PRK,0
+1972,South Africa,ZAF,0
+1973,United States,USA,27835
+1973,Russia,RUS,15878
+1973,United Kingdom,GBR,500
+1973,France,FRA,116
+1973,China,CHN,150
+1973,India,IND,0
+1973,Pakistan,PAK,0
+1973,Israel,ISR,15
+1973,North Korea,PRK,0
+1973,South Africa,ZAF,0
+1974,United States,USA,28537
+1974,Russia,RUS,17286
+1974,United Kingdom,GBR,500
+1974,France,FRA,145
+1974,China,CHN,170
+1974,India,IND,0
+1974,Pakistan,PAK,0
+1974,Israel,ISR,17
+1974,North Korea,PRK,0
+1974,South Africa,ZAF,0
+1975,United States,USA,27519
+1975,Russia,RUS,19235
+1975,United Kingdom,GBR,500
+1975,France,FRA,188
+1975,China,CHN,180
+1975,India,IND,0
+1975,Pakistan,PAK,0
+1975,Israel,ISR,20
+1975,North Korea,PRK,0
+1975,South Africa,ZAF,0
+1976,United States,USA,25914
+1976,Russia,RUS,22165
+1976,United Kingdom,GBR,500
+1976,France,FRA,212
+1976,China,CHN,180
+1976,India,IND,0
+1976,Pakistan,PAK,0
+1976,Israel,ISR,22
+1976,North Korea,PRK,0
+1976,South Africa,ZAF,0
+1977,United States,USA,25542
+1977,Russia,RUS,24281
+1977,United Kingdom,GBR,500
+1977,France,FRA,228
+1977,China,CHN,180
+1977,India,IND,0
+1977,Pakistan,PAK,0
+1977,Israel,ISR,24
+1977,North Korea,PRK,0
+1977,South Africa,ZAF,0
+1978,United States,USA,24418
+1978,Russia,RUS,26169
+1978,United Kingdom,GBR,500
+1978,France,FRA,235
+1978,China,CHN,190
+1978,India,IND,0
+1978,Pakistan,PAK,0
+1978,Israel,ISR,26
+1978,North Korea,PRK,0
+1978,South Africa,ZAF,0
+1979,United States,USA,24138
+1979,Russia,RUS,28258
+1979,United Kingdom,GBR,500
+1979,France,FRA,235
+1979,China,CHN,195
+1979,India,IND,0
+1979,Pakistan,PAK,0
+1979,Israel,ISR,29
+1979,North Korea,PRK,0
+1979,South Africa,ZAF,0
+1980,United States,USA,24104
+1980,Russia,RUS,30665
+1980,United Kingdom,GBR,500
+1980,France,FRA,250
+1980,China,CHN,205
+1980,India,IND,0
+1980,Pakistan,PAK,0
+1980,Israel,ISR,31
+1980,North Korea,PRK,0
+1980,South Africa,ZAF,0
+1981,United States,USA,23208
+1981,Russia,RUS,32146
+1981,United Kingdom,GBR,500
+1981,France,FRA,274
+1981,China,CHN,210
+1981,India,IND,0
+1981,Pakistan,PAK,0
+1981,Israel,ISR,33
+1981,North Korea,PRK,0
+1981,South Africa,ZAF,0
+1982,United States,USA,22886
+1982,Russia,RUS,33486
+1982,United Kingdom,GBR,385
+1982,France,FRA,274
+1982,China,CHN,216
+1982,India,IND,0
+1982,Pakistan,PAK,0
+1982,Israel,ISR,35
+1982,North Korea,PRK,0
+1982,South Africa,ZAF,3
+1983,United States,USA,23305
+1983,Russia,RUS,35130
+1983,United Kingdom,GBR,380
+1983,France,FRA,279
+1983,China,CHN,218
+1983,India,IND,0
+1983,Pakistan,PAK,0
+1983,Israel,ISR,38
+1983,North Korea,PRK,0
+1983,South Africa,ZAF,3
+1984,United States,USA,23459
+1984,Russia,RUS,36825
+1984,United Kingdom,GBR,350
+1984,France,FRA,280
+1984,China,CHN,220
+1984,India,IND,0
+1984,Pakistan,PAK,0
+1984,Israel,ISR,40
+1984,North Korea,PRK,0
+1984,South Africa,ZAF,3
+1985,United States,USA,23368
+1985,Russia,RUS,38582
+1985,United Kingdom,GBR,350
+1985,France,FRA,360
+1985,China,CHN,222
+1985,India,IND,0
+1985,Pakistan,PAK,0
+1985,Israel,ISR,42
+1985,North Korea,PRK,0
+1985,South Africa,ZAF,3
+1986,United States,USA,23317
+1986,Russia,RUS,40159
+1986,United Kingdom,GBR,350
+1986,France,FRA,355
+1986,China,CHN,224
+1986,India,IND,0
+1986,Pakistan,PAK,0
+1986,Israel,ISR,44
+1986,North Korea,PRK,0
+1986,South Africa,ZAF,3
+1987,United States,USA,23575
+1987,Russia,RUS,38107
+1987,United Kingdom,GBR,350
+1987,France,FRA,420
+1987,China,CHN,226
+1987,India,IND,0
+1987,Pakistan,PAK,0
+1987,Israel,ISR,47
+1987,North Korea,PRK,0
+1987,South Africa,ZAF,4
+1988,United States,USA,23205
+1988,Russia,RUS,36538
+1988,United Kingdom,GBR,350
+1988,France,FRA,410
+1988,China,CHN,228
+1988,India,IND,0
+1988,Pakistan,PAK,0
+1988,Israel,ISR,49
+1988,North Korea,PRK,0
+1988,South Africa,ZAF,5
+1989,United States,USA,22217
+1989,Russia,RUS,35078
+1989,United Kingdom,GBR,350
+1989,France,FRA,410
+1989,China,CHN,230
+1989,India,IND,0
+1989,Pakistan,PAK,0
+1989,Israel,ISR,51
+1989,North Korea,PRK,0
+1989,South Africa,ZAF,6
+1990,United States,USA,21392
+1990,Russia,RUS,32980
+1990,United Kingdom,GBR,350
+1990,France,FRA,505
+1990,China,CHN,232
+1990,India,IND,0
+1990,Pakistan,PAK,0
+1990,Israel,ISR,53
+1990,North Korea,PRK,0
+1990,South Africa,ZAF,0
+1991,United States,USA,19008
+1991,Russia,RUS,29154
+1991,United Kingdom,GBR,350
+1991,France,FRA,540
+1991,China,CHN,234
+1991,India,IND,0
+1991,Pakistan,PAK,0
+1991,Israel,ISR,56
+1991,North Korea,PRK,0
+1991,South Africa,ZAF,0
+1992,United States,USA,13708
+1992,Russia,RUS,26734
+1992,United Kingdom,GBR,250
+1992,France,FRA,540
+1992,China,CHN,234
+1992,India,IND,0
+1992,Pakistan,PAK,0
+1992,Israel,ISR,58
+1992,North Korea,PRK,0
+1992,South Africa,ZAF,0
+1993,United States,USA,11511
+1993,Russia,RUS,24403
+1993,United Kingdom,GBR,250
+1993,France,FRA,525
+1993,China,CHN,234
+1993,India,IND,0
+1993,Pakistan,PAK,0
+1993,Israel,ISR,60
+1993,North Korea,PRK,0
+1993,South Africa,ZAF,0
+1994,United States,USA,10979
+1994,Russia,RUS,21339
+1994,United Kingdom,GBR,250
+1994,France,FRA,510
+1994,China,CHN,234
+1994,India,IND,0
+1994,Pakistan,PAK,0
+1994,Israel,ISR,62
+1994,North Korea,PRK,0
+1994,South Africa,ZAF,0
+1995,United States,USA,10904
+1995,Russia,RUS,18179
+1995,United Kingdom,GBR,234
+1995,France,FRA,500
+1995,China,CHN,234
+1995,India,IND,0
+1995,Pakistan,PAK,0
+1995,Israel,ISR,63
+1995,North Korea,PRK,0
+1995,South Africa,ZAF,0
+1996,United States,USA,11011
+1996,Russia,RUS,15942
+1996,United Kingdom,GBR,203
+1996,France,FRA,450
+1996,China,CHN,234
+1996,India,IND,0
+1996,Pakistan,PAK,0
+1996,Israel,ISR,64
+1996,North Korea,PRK,0
+1996,South Africa,ZAF,0
+1997,United States,USA,10903
+1997,Russia,RUS,15442
+1997,United Kingdom,GBR,203
+1997,France,FRA,450
+1997,China,CHN,232
+1997,India,IND,0
+1997,Pakistan,PAK,0
+1997,Israel,ISR,66
+1997,North Korea,PRK,0
+1997,South Africa,ZAF,0
+1998,United States,USA,10732
+1998,Russia,RUS,14368
+1998,United Kingdom,GBR,240
+1998,France,FRA,450
+1998,China,CHN,232
+1998,India,IND,3
+1998,Pakistan,PAK,2
+1998,Israel,ISR,68
+1998,North Korea,PRK,0
+1998,South Africa,ZAF,0
+1999,United States,USA,10685
+1999,Russia,RUS,13188
+1999,United Kingdom,GBR,240
+1999,France,FRA,450
+1999,China,CHN,232
+1999,India,IND,8
+1999,Pakistan,PAK,8
+1999,Israel,ISR,70
+1999,North Korea,PRK,0
+1999,South Africa,ZAF,0
+2000,United States,USA,10577
+2000,Russia,RUS,12188
+2000,United Kingdom,GBR,280
+2000,France,FRA,470
+2000,China,CHN,232
+2000,India,IND,13
+2000,Pakistan,PAK,14
+2000,Israel,ISR,72
+2000,North Korea,PRK,0
+2000,South Africa,ZAF,0
+2001,United States,USA,10526
+2001,Russia,RUS,11152
+2001,United Kingdom,GBR,280
+2001,France,FRA,350
+2001,China,CHN,235
+2001,India,IND,18
+2001,Pakistan,PAK,20
+2001,Israel,ISR,74
+2001,North Korea,PRK,0
+2001,South Africa,ZAF,0
+2002,United States,USA,10457
+2002,Russia,RUS,10114
+2002,United Kingdom,GBR,280
+2002,France,FRA,350
+2002,China,CHN,235
+2002,India,IND,23
+2002,Pakistan,PAK,26
+2002,Israel,ISR,76
+2002,North Korea,PRK,0
+2002,South Africa,ZAF,0
+2003,United States,USA,10027
+2003,Russia,RUS,9076
+2003,United Kingdom,GBR,280
+2003,France,FRA,350
+2003,China,CHN,235
+2003,India,IND,28
+2003,Pakistan,PAK,32
+2003,Israel,ISR,78
+2003,North Korea,PRK,0
+2003,South Africa,ZAF,0
+2004,United States,USA,8570
+2004,Russia,RUS,8038
+2004,United Kingdom,GBR,280
+2004,France,FRA,350
+2004,China,CHN,235
+2004,India,IND,33
+2004,Pakistan,PAK,38
+2004,Israel,ISR,80
+2004,North Korea,PRK,0
+2004,South Africa,ZAF,0
+2005,United States,USA,8360
+2005,Russia,RUS,7000
+2005,United Kingdom,GBR,280
+2005,France,FRA,350
+2005,China,CHN,235
+2005,India,IND,38
+2005,Pakistan,PAK,44
+2005,Israel,ISR,80
+2005,North Korea,PRK,0
+2005,South Africa,ZAF,0
+2006,United States,USA,7853
+2006,Russia,RUS,6643
+2006,United Kingdom,GBR,245
+2006,France,FRA,350
+2006,China,CHN,235
+2006,India,IND,43
+2006,Pakistan,PAK,50
+2006,Israel,ISR,80
+2006,North Korea,PRK,0
+2006,South Africa,ZAF,0
+2007,United States,USA,5709
+2007,Russia,RUS,6286
+2007,United Kingdom,GBR,245
+2007,France,FRA,350
+2007,China,CHN,235
+2007,India,IND,50
+2007,Pakistan,PAK,60
+2007,Israel,ISR,80
+2007,North Korea,PRK,0
+2007,South Africa,ZAF,0
+2008,United States,USA,5273
+2008,Russia,RUS,5929
+2008,United Kingdom,GBR,245
+2008,France,FRA,300
+2008,China,CHN,235
+2008,India,IND,60
+2008,Pakistan,PAK,70
+2008,Israel,ISR,80
+2008,North Korea,PRK,0
+2008,South Africa,ZAF,0
+2009,United States,USA,5113
+2009,Russia,RUS,5527
+2009,United Kingdom,GBR,245
+2009,France,FRA,300
+2009,China,CHN,240
+2009,India,IND,70
+2009,Pakistan,PAK,80
+2009,Israel,ISR,80
+2009,North Korea,PRK,0
+2009,South Africa,ZAF,0
+2010,United States,USA,5066
+2010,Russia,RUS,5215
+2010,United Kingdom,GBR,225
+2010,France,FRA,300
+2010,China,CHN,240
+2010,India,IND,80
+2010,Pakistan,PAK,90
+2010,Israel,ISR,80
+2010,North Korea,PRK,0
+2010,South Africa,ZAF,0
+2011,United States,USA,4897
+2011,Russia,RUS,4858
+2011,United Kingdom,GBR,225
+2011,France,FRA,300
+2011,China,CHN,240
+2011,India,IND,90
+2011,Pakistan,PAK,100
+2011,Israel,ISR,80
+2011,North Korea,PRK,0
+2011,South Africa,ZAF,0
+2012,United States,USA,4881
+2012,Russia,RUS,4750
+2012,United Kingdom,GBR,225
+2012,France,FRA,300
+2012,China,CHN,240
+2012,India,IND,100
+2012,Pakistan,PAK,110
+2012,Israel,ISR,80
+2012,North Korea,PRK,0
+2012,South Africa,ZAF,0
+2013,United States,USA,4804
+2013,Russia,RUS,4650
+2013,United Kingdom,GBR,225
+2013,France,FRA,300
+2013,China,CHN,250
+2013,India,IND,100
+2013,Pakistan,PAK,115
+2013,Israel,ISR,80
+2013,North Korea,PRK,0
+2013,South Africa,ZAF,0
+2014,United States,USA,4717
+2014,Russia,RUS,4600
+2014,United Kingdom,GBR,225
+2014,France,FRA,300
+2014,China,CHN,250
+2014,India,IND,100
+2014,Pakistan,PAK,120
+2014,Israel,ISR,80
+2014,North Korea,PRK,0
+2014,South Africa,ZAF,0
+2015,United States,USA,4571
+2015,Russia,RUS,4500
+2015,United Kingdom,GBR,225
+2015,France,FRA,300
+2015,China,CHN,260
+2015,India,IND,110
+2015,Pakistan,PAK,125
+2015,Israel,ISR,80
+2015,North Korea,PRK,5
+2015,South Africa,ZAF,0
+2016,United States,USA,4018
+2016,Russia,RUS,4490
+2016,United Kingdom,GBR,225
+2016,France,FRA,300
+2016,China,CHN,260
+2016,India,IND,120
+2016,Pakistan,PAK,130
+2016,Israel,ISR,80
+2016,North Korea,PRK,5
+2016,South Africa,ZAF,0
+2017,United States,USA,3822
+2017,Russia,RUS,4300
+2017,United Kingdom,GBR,225
+2017,France,FRA,300
+2017,China,CHN,270
+2017,India,IND,130
+2017,Pakistan,PAK,140
+2017,Israel,ISR,80
+2017,North Korea,PRK,5
+2017,South Africa,ZAF,0
+2018,United States,USA,3785
+2018,Russia,RUS,4350
+2018,United Kingdom,GBR,225
+2018,France,FRA,300
+2018,China,CHN,280
+2018,India,IND,140
+2018,Pakistan,PAK,150
+2018,Israel,ISR,80
+2018,North Korea,PRK,10
+2018,South Africa,ZAF,0
+2019,United States,USA,3805
+2019,Russia,RUS,4330
+2019,United Kingdom,GBR,225
+2019,France,FRA,300
+2019,China,CHN,290
+2019,India,IND,140
+2019,Pakistan,PAK,150
+2019,Israel,ISR,80
+2019,North Korea,PRK,15
+2019,South Africa,ZAF,0
+2020,United States,USA,3750
+2020,Russia,RUS,4310
+2020,United Kingdom,GBR,225
+2020,France,FRA,290
+2020,China,CHN,350
+2020,India,IND,150
+2020,Pakistan,PAK,160
+2020,Israel,ISR,90
+2020,North Korea,PRK,15
+2020,South Africa,ZAF,0
+2021,United States,USA,3713
+2021,Russia,RUS,4495
+2021,United Kingdom,GBR,225
+2021,France,FRA,290
+2021,China,CHN,370
+2021,India,IND,160
+2021,Pakistan,PAK,165
+2021,Israel,ISR,90
+2021,North Korea,PRK,20
+2021,South Africa,ZAF,0
+2022,United States,USA,3768
+2022,Russia,RUS,4477
+2022,United Kingdom,GBR,225
+2022,France,FRA,290
+2022,China,CHN,390
+2022,India,IND,160
+2022,Pakistan,PAK,165
+2022,Israel,ISR,90
+2022,North Korea,PRK,25
+2022,South Africa,ZAF,0
+2023,United States,USA,3748
+2023,Russia,RUS,4489
+2023,United Kingdom,GBR,225
+2023,France,FRA,290
+2023,China,CHN,410
+2023,India,IND,164
+2023,Pakistan,PAK,170
+2023,Israel,ISR,90
+2023,North Korea,PRK,30
+2023,South Africa,ZAF,0
+2024,United States,USA,3708
+2024,Russia,RUS,4380
+2024,United Kingdom,GBR,225
+2024,France,FRA,290
+2024,China,CHN,500
+2024,India,IND,172
+2024,Pakistan,PAK,170
+2024,Israel,ISR,90
+2024,North Korea,PRK,50
+2024,South Africa,ZAF,0
+2025,United States,USA,3700
+2025,Russia,RUS,4309
+2025,United Kingdom,GBR,225
+2025,France,FRA,290
+2025,China,CHN,600
+2025,India,IND,180
+2025,Pakistan,PAK,170
+2025,Israel,ISR,90
+2025,North Korea,PRK,50
+2025,South Africa,ZAF,0
+2026,United States,USA,3700
+2026,Russia,RUS,4400
+2026,United Kingdom,GBR,225
+2026,France,FRA,290
+2026,China,CHN,620
+2026,India,IND,190
+2026,Pakistan,PAK,170
+2026,Israel,ISR,90
+2026,North Korea,PRK,60
+2026,South Africa,ZAF,0

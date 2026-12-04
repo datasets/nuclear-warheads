@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://ourworldindata.org/grapher/nuclear-warhead-stockpiles.csv?v=1&csvType=full&useColumnShortNames=true",
+    "file": "owid-nuclear-warhead-stockpiles.csv",
+    "retrieved": "2026-12-04",
+    "bytes": 20086,
+    "sha256": "2f38e76406e3de5e726cf7d5026af345776afeb6f46cf5ceef22fbc01ddc36ea"
+  },
+  {
+    "url": "https://ourworldindata.org/grapher/nuclear-warhead-stockpiles.metadata.json?v=1&csvType=full&useColumnShortNames=true",
+    "file": "owid-nuclear-warhead-stockpiles.metadata.json",
+    "retrieved": "2026-12-04",
+    "bytes": 2249,
+    "sha256": "7a87af3ae40118acce8dd8df0e9d50a1e3f8ab4b1eef0b64375ad6c4636672b3"
+  },
+  {
+    "url": "https://api.ourworldindata.org/v1/indicators/1229473.metadata.json",
+    "file": "owid-indicator-1229473.metadata.json",
+    "retrieved": "2026-12-04",
+    "bytes": 6771,
+    "sha256": "d9c3cb4b48b3346ad412b8bdce0178be5f270f60bbd5045ed023e73e9de1a756"
+  },
+  {
+    "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+    "file": "fas-status-world-nuclear-forces.html",
+    "retrieved": "2026-12-04",
+    "bytes": 119474,
+    "sha256": "50e6f6b1b234f0347149228dccd0e4f4426bbfd07c0507110fe0daf966096d96"
+  }
+]

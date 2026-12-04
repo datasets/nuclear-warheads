@@ -1,0 +1,37 @@
+# Re-fetches the FAS nuclear warhead estimates from Our World in Data and rebuilds
+# data/*.csv and charts/*.svg. FAS updates about once a year; this runs monthly
+# (9th, UTC) and commits only when the data changed. The build fails, and
+# nothing is committed, if the source's shape changes.
+name: update
+on:
+  schedule:
+    - cron: "23 6 9 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch FAS estimates via Our World in Data
+        run: node scripts/fetch.mjs
+      - name: Build CSVs and charts
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ charts/ archive/
+          git commit -m "Update nuclear warhead estimates from FAS via OWID (to $(tail -n 1 data/world-total.csv | cut -d, -f1))"
+          git push

@@ -1,0 +1,58 @@
+{
+  "name": "nuclear-warheads",
+  "title": "Nuclear Warhead Stockpiles by Country and World Total Inventory, 1945-2026 (Federation of American Scientists)",
+  "description": "Estimated number of nuclear warheads held by each nuclear-armed country every year since 1945 (United States, Russia including the Soviet Union, United Kingdom, France, China, India, Pakistan, Israel, North Korea and South Africa), and the estimated world total inventory, which also counts retired warheads awaiting dismantlement. Country figures are military stockpiles: warheads in the custody of the military and earmarked for use, excluding retired warheads. All figures are estimates: stockpile sizes are national secrets. Source: Federation of American Scientists (Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns and Mackenzie Knight-Boyle), Estimated Global Nuclear Warhead Inventories, as republished by Our World in Data (CC BY 4.0). Updated when FAS and Our World in Data publish new estimates (about once a year).",
+  "status": "monitored",
+  "keywords": ["nuclear weapons", "nuclear warheads", "arms control", "defence", "FAS", "Nuclear Notebook"],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International, as recorded by Our World in Data for the FAS data (origin licence \"CC BY 4.0\"; not marked non-redistributable). The FAS page states no other terms. Cite: Federation of American Scientists (Kristensen, Korda, Norris, Johns and Knight-Boyle), Estimated Global Nuclear Warhead Inventories, 2026; with minor processing by Our World in Data.",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Federation of American Scientists, Status of World Nuclear Forces 2026 and Estimated Global Nuclear Warhead Inventories (Kristensen, Korda, Norris, Johns and Knight-Boyle)",
+      "path": "https://fas.org/initiative/status-world-nuclear-forces/"
+    },
+    {
+      "title": "Our World in Data, Estimated number of nuclear warheads (grapher: nuclear-warhead-stockpiles), FAS data with minor processing, dataset version 2026-05-13",
+      "path": "https://ourworldindata.org/grapher/nuclear-warhead-stockpiles"
+    }
+  ],
+  "upkeep": { "mode": "living", "refresh": "annual", "workflow": ".github/workflows/update.yml" },
+  "resources": [
+    {
+      "path": "data/stockpiles-by-country.csv",
+      "name": "stockpiles-by-country",
+      "title": "Estimated military stockpile of nuclear warheads, by country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Year, 1945 to the latest FAS estimate. FAS's current-year figures describe the start of the year." },
+          { "name": "country", "type": "string", "constraints": { "enum": ["United States", "Russia", "United Kingdom", "France", "China", "India", "Pakistan", "Israel", "North Korea", "South Africa"] }, "description": "Nuclear-armed country. Russia includes the Soviet Union up to 1991." },
+          { "name": "iso3", "type": "string", "description": "ISO 3166-1 alpha-3 code (RUS also covers the Soviet Union)." },
+          { "name": "warheads", "type": "integer", "constraints": { "minimum": 0 }, "description": "Estimated number of warheads in the country's military stockpile: warheads in the custody of the military and earmarked for use, deployed or in reserve. Excludes retired warheads awaiting dismantlement. 0 means none in FAS's estimate (before a country's first weapons, or after South Africa dismantled its arsenal)." }
+        ],
+        "primaryKey": ["year", "country"]
+      }
+    },
+    {
+      "path": "data/world-total.csv",
+      "name": "world-total",
+      "title": "Estimated world total inventory of nuclear warheads, by year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Year, 1945 to the latest FAS estimate." },
+          { "name": "total_inventory", "type": "integer", "constraints": { "minimum": 0 }, "description": "FAS's estimated world total inventory: warheads in military stockpiles plus retired but still intact warheads awaiting dismantlement (OWID entity 'World')." },
+          { "name": "stockpiles_sum", "type": "integer", "constraints": { "minimum": 0 }, "description": "Sum of the ten country military stockpiles in stockpiles-by-country.csv for the year (computed for this dataset). The two series are separate FAS estimates and do not reconcile in every year: in 7 years between 1967 and 1980 the world total is below this sum, so the difference is not a reliable count of retired warheads." }
+        ],
+        "primaryKey": ["year"]
+      }
+    }
+  ]
+}
