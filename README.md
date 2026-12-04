@@ -55,4 +55,4 @@ Licence: this compilation is dedicated to the public domain under the [Open Data
 
 ## Upkeep
 
-This dataset is updated annually, when FAS publishes new estimates. A GitHub Actions job fetches the FAS data on the 9th of each month. If it changed, the rebuilt data goes to a review branch with an issue, not straight to the main branch, so the dated figures above can be updated and checked first. The job fails, and publishes nothing, if the download is broken, truncated or changes shape.
+This dataset is updated annually, when FAS publishes new estimates. A GitHub Actions job fetches the FAS data on the 9th of each month. If it changed, the rebuilt data goes to a review branch with an issue, not straight to the main branch, so the dated figures above can be updated and checked first. The job fails, and publishes nothing, if the download is broken, truncated or changes shape. The view titles and descriptions in `datapackage.json` are hand-written (the 2026 year in the bar view's title, and the figures in both descriptions), so update them on each refresh.

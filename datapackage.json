@@ -14,7 +14,7 @@
   "licenses": [
     {
       "name": "PDDL-1.0",
-      "title": "Open Data Commons Public Domain Dedication and License 1.0 (for this compilation). FAS states no licence; the figures are factual counts. Credit: Federation of American Scientists (Kristensen, Korda, Johns, Knight-Boyle and Norris).",
+      "title": "Open Data Commons Public Domain Dedication and License 1.0",
       "path": "https://opendatacommons.org/licenses/pddl/1-0/"
     }
   ],
@@ -206,12 +206,12 @@
   "views": [
     {
       "name": "world-total",
-      "title": "Nuclear warheads in the world, 1945-2026",
-      "description": "Estimated total inventory, including retired warheads awaiting dismantlement. Source: FAS.",
+      "title": "Nuclear warheads in the world since 1945",
+      "description": "Estimated total inventory of nuclear warheads, including retired ones awaiting dismantlement. The world's arsenal peaked at about 70,000 in 1986 and has fallen by more than four-fifths, to about 12,000. In 2025 it rose for the first time since 1986.",
       "resourceName": "world-total",
       "specType": "plot",
       "spec": {
-        "height": 340,
+        "height": 400,
         "marginLeft": 56,
         "x": {
           "tickFormat": "d"
@@ -222,9 +222,22 @@
           "domain": [
             0,
             80000
-          ]
+          ],
+          "label": "Warheads"
         },
         "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 1986
+              }
+            ],
+            "x": "year",
+            "stroke": "#9ca3af",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
           {
             "type": "areaY",
             "x": "year",
@@ -252,9 +265,9 @@
             "x": "year",
             "y": "total_inventory",
             "text": "label",
-            "dy": -10,
-            "textAnchor": "middle",
-            "fontSize": 12
+            "dy": -6,
+            "textAnchor": "start",
+            "dx": 6
           },
           {
             "type": "text",
@@ -268,9 +281,8 @@
             "x": "year",
             "y": "total_inventory",
             "text": "label",
-            "dy": -40,
-            "textAnchor": "end",
-            "fontSize": 12
+            "dy": -14,
+            "textAnchor": "end"
           }
         ]
       }
@@ -278,7 +290,7 @@
     {
       "name": "stockpiles-2026",
       "title": "Nuclear warhead stockpiles by country, 2026",
-      "description": "Estimated military stockpile (excludes retired warheads). Source: FAS.",
+      "description": "Estimated military stockpiles: warheads deployed or held in reserve, excluding retired ones. Russia and the United States hold more than four in five of the roughly 9,700 kept for use; China's 620 is up from 260 in 2016.",
       "resourceName": "forces-latest",
       "specType": "plot",
       "spec": {
@@ -289,7 +301,8 @@
           "domain": [
             0,
             5000
-          ]
+          ],
+          "label": "Warheads"
         },
         "y": {
           "grid": false
@@ -308,8 +321,7 @@
             "y": "country",
             "text": "military_stockpile",
             "textAnchor": "start",
-            "dx": 4,
-            "fontSize": 12
+            "dx": 4
           }
         ]
       }
