@@ -242,15 +242,15 @@
             "type": "areaY",
             "x": "year",
             "y": "total_inventory",
-            "fill": "#1D6996",
-            "fillOpacity": 0.15,
+            "fill": "#111111",
+            "fillOpacity": 0.06,
             "tip": false
           },
           {
             "type": "line",
             "x": "year",
             "y": "total_inventory",
-            "stroke": "#1D6996",
+            "stroke": "#111111",
             "sort": "year"
           },
           {
@@ -312,7 +312,7 @@
             "type": "barX",
             "x": "military_stockpile",
             "y": "country",
-            "fill": "#1D6996",
+            "fill": "#111111",
             "sort": "military_stockpile"
           },
           {
