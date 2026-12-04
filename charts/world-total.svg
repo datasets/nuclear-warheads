@@ -36,6 +36,6 @@
 <circle class="fill dotring" cx="628" cy="285.915625" r="4.5" stroke-width="2"/>
 <text class="ink val" x="638" y="283.915625">12,187</text>
 <text class="ink2 lab" x="638" y="299.915625">2026</text>
-<text class="muted note" x="24" y="368">Source: Federation of American Scientists (Kristensen, Korda et al.), via Our World in Data. All figures are estimates.</text>
+<text class="muted note" x="24" y="368">Source: Federation of American Scientists (Kristensen, Korda et al.). All figures are estimates.</text>
 <text class="muted note" x="24" y="384">datahub.io/core/nuclear-warheads</text>
 </svg>

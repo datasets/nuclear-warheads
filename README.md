@@ -1,38 +1,58 @@
-How many nuclear warheads each country has held, every year since 1945, as estimated by the Federation of American Scientists (FAS) Nuclear Information Project (Hans M. Kristensen, Matt Korda and colleagues, building on the work of Robert S. Norris, Thomas Cochran and William Arkin). One table gives the military stockpile of each of the ten countries that have had nuclear weapons: the United States, Russia (the Soviet Union up to 1991), the United Kingdom, France, China, India, Pakistan, Israel, North Korea and South Africa. A second gives FAS's estimate of the world total inventory, which also counts retired warheads waiting to be taken apart. At the start of 2026 the world had an estimated 12,187 warheads, of which 9,745 were in military stockpiles.
-
-![Nuclear warheads in the world, 1945-2026: estimated total inventory, peaking at 70,374 in 1986 and falling to 12,187 in 2026](charts/world-total.svg)
-
 ## What stands out
 
-The world's nuclear arsenal peaked at an estimated 70,374 warheads in 1986 and has since fallen by 83%, to 12,187 in 2026. Over the same years the US and Russian military stockpiles together fell by 55,376, and the two still hold 83% of the warheads in military stockpiles (8,100 of 9,745). But the fall is slowing, and the warheads countries keep for use are rising again: military stockpiles added up to 9,272 in 2017, the lowest since 1958, and 9,745 in 2026. China's stockpile grew from 260 in 2016 to 620 in 2026, India's from 120 to 190, Pakistan's from 130 to 170 and North Korea's from 5 to 60. In 2025 the world total rose, from 12,121 to 12,241, the only year-on-year rise in these estimates since 1986.
-
-![Military stockpiles by country, 2026: Russia 4,400, United States 3,700, China 620, France 290, United Kingdom 225, India 190, Pakistan 170, Israel 90, North Korea 60](charts/stockpiles-latest.svg)
+- **The world's arsenal peaked at about 70,000 warheads in 1986.** By 2026 it was down to about 12,000, a fall of more than four-fifths.
+- **Russia and the United States still hold most of them.** Of the roughly 9,700 warheads kept for use in 2026, Russia has 4,400 and the US 3,700: more than four in five.
+- **The warheads kept for use are rising again.** Military stockpiles bottomed out at about 9,300 in 2017, the lowest since 1958, and were back up to about 9,700 by 2026.
+- **China is adding the most.** Its stockpile went from 260 in 2016 to 620 in 2026. India, Pakistan and North Korea are growing too.
+- **In 2025 the world total rose for the first time since 1986**, to about 12,200.
 
 ## Data
 
-- `data/stockpiles-by-country.csv`: one row per country and year, 1945-2026 (820 rows). Columns: `year`, `country`, `iso3`, `warheads` (estimated military stockpile). Every country has a row for every year; years before a country's first weapons are 0.
+Estimates from the Federation of American Scientists (FAS), one row per country per year since 1945.
+
+- `data/stockpiles-by-country.csv`: one row per country and year, 1945-2026 (820 rows). Columns: `year`, `country`, `iso3`, `warheads` (estimated military stockpile). Ten countries: the United States, Russia (the Soviet Union up to 1991), the United Kingdom, France, China, India, Pakistan, Israel, North Korea and South Africa. Years before a country's first weapons are 0.
 - `data/world-total.csv`: one row per year, 1945-2026 (82 rows). Columns: `year`, `total_inventory` (FAS's world total, including retired warheads awaiting dismantlement) and `stockpiles_sum` (the ten country stockpiles added up, computed for this dataset).
+- `data/forces-latest.csv`: the latest year (2026) by country, nine rows. Columns: `deployed_strategic`, `deployed_nonstrategic`, `reserve_nondeployed`, `military_stockpile`, `retired` (blank where FAS gives no estimate) and `total_inventory`.
 
 FAS's definitions:
 
 - **Military stockpile**: warheads "in the custody of the military and earmarked for use by military forces", whether deployed on missiles and at bomber bases or held in reserve.
 - **Total inventory**: the military stockpile plus "retired, but still intact, warheads awaiting dismantlement".
 
+The 2026 figures:
+
+| Country | Deployed strategic | Deployed nonstrategic | Reserve | Military stockpile | Retired | Total inventory |
+|---|---:|---:|---:|---:|---:|---:|
+| Russia | 1,796 | 0 | 2,604 | 4,400 | 1,020 | 5,420 |
+| United States | 1,670 | 100 | 1,930 | 3,700 | 1,342 | 5,042 |
+| China | 34 | 0 | 586 | 620 | | 620 |
+| France | 280 | 0 | 10 | 290 | 80 | 370 |
+| United Kingdom | 120 | 0 | 105 | 225 | | 225 |
+| India | 12 | 0 | 178 | 190 | | 190 |
+| Pakistan | 0 | 0 | 170 | 170 | | 170 |
+| Israel | 0 | 0 | 90 | 90 | | 90 |
+| North Korea | 0 | 0 | 60 | 60 | | 60 |
+| **World** | 3,912 | 100 | 5,733 | 9,745 | 2,442 | 12,187 |
+
+FAS's data give India 12 deployed strategic warheads; the table on FAS's web page shows 0 (see `archive/PROVENANCE.md`). The world peak was 70,374 in 1986; the 2017 stockpile low was 9,272; the world total went from 12,121 in 2024 to 12,241 in 2025.
+
 ## Caveats
 
-- **These are estimates.** FAS: "The exact number of nuclear weapons in each country's possession is a closely held national secret, so the estimates presented here come with significant uncertainty." FAS says its US estimate is based on "real" numbers the US government has declassified, while the estimates for several other countries are "highly uncertain"; Israel is the most opaque. The United Kingdom stopped publishing figures in 2021 and France in 2026.
-- **Stockpile is not total inventory.** The country series exclude retired warheads; only the world total includes them. In 2026 FAS estimates 1,020 retired Russian warheads and 1,342 retired US warheads awaiting dismantlement, on top of their stockpiles of 4,400 and 3,700.
+- **These are estimates.** FAS: "The exact number of nuclear weapons in each country's possession is a closely held national secret, so the estimates presented here come with significant uncertainty." FAS bases its US estimate on figures the US government has declassified; the estimates for several other countries are highly uncertain, and Israel is the most opaque.
+- **Stockpile is not total inventory.** The country series exclude retired warheads; only the world total and `forces-latest.csv` include them.
 - **Don't subtract to get retired warheads.** The world total and the country series are separate FAS estimates. In 7 years (1967-69, 1976-78 and 1980) the world total is below the sum of the country stockpiles, by up to 1,295 (1976), so `total_inventory` minus `stockpiles_sum` is not a reliable count of retired warheads.
-- **Russia includes the Soviet Union.** The Russia series is the Soviet Union's arsenal up to 1991.
-- **FAS revises its history.** Each update can change earlier years as new information comes out, so figures here may differ from older FAS publications. The 2026 country values match the FAS "Status of World Nuclear Forces 2026" table.
+- **Russia includes the Soviet Union** up to 1991.
+- **FAS revises its history.** Each update can change earlier years as new information comes out, so figures here may differ from older FAS publications.
 - **A warhead count is not a measure of destructive power.** Warheads range from low-yield bombs to multi-megaton weapons.
 
 ## Source and licence
 
-Federation of American Scientists, Nuclear Information Project: Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns and Mackenzie Knight-Boyle, Estimated Global Nuclear Warhead Inventories and Status of World Nuclear Forces 2026, https://fas.org/initiative/status-world-nuclear-forces/. Year-by-year figures from Our World in Data's republication of the FAS series ("with minor processing by Our World in Data"), https://ourworldindata.org/grapher/nuclear-warhead-stockpiles, dataset version 2026-05-13, retrieved 2026-12-04.
+Federation of American Scientists, Nuclear Information Project: Hans M. Kristensen, Matt Korda, Eliana Johns, Mackenzie Knight-Boyle and Robert S. Norris, [Status of World Nuclear Forces 2026](https://fas.org/initiative/status-world-nuclear-forces/) and its Estimated Global Nuclear Warhead Inventories, 1945-2026. The data come from the two Tableau Public dashboards embedded on that page, retrieved 2026-12-04; see `archive/PROVENANCE.md`.
 
-Licence: Creative Commons Attribution 4.0 International (CC BY 4.0). Our World in Data records the FAS data's licence as CC BY 4.0 and does not mark it non-redistributable; the FAS page states no other terms. The figures are factual estimates.
+Please cite: Hans M. Kristensen, Matt Korda, Eliana Johns, Mackenzie Knight-Boyle and Robert S. Norris, Federation of American Scientists, Status of World Nuclear Forces 2026. This is DataHub's tidy compilation of the FAS estimates; it is not an official FAS product.
 
-Please cite: Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns and Mackenzie Knight-Boyle, Federation of American Scientists, Estimated Global Nuclear Warhead Inventories (2026), via Our World in Data. This is DataHub's tidy compilation of the FAS estimates; it is not an official FAS product.
+Licence: this compilation is dedicated to the public domain under the [Open Data Commons Public Domain Dedication and License (PDDL) 1.0](https://opendatacommons.org/licenses/pddl/1-0/). FAS states no licence for these estimates (its site has no terms-of-use page; the footer says only "© 2026"). The figures are factual counts, which are not protected by copyright in the US, where FAS is based. Please credit FAS as above.
 
-This dataset is updated annually. FAS updates its estimates about once a year (Our World in Data expects the next update around May 2027). A GitHub Actions job checks Our World in Data every month; when the figures change, it rebuilds the tables and charts on a review branch and opens an issue, so that this README's dated figures are updated before the new data reaches the main branch. The build checks that every country has every year, that values are whole numbers, that no year already published goes missing, and that 2026 matches the FAS 2026 table; see `archive/PROVENANCE.md`. The figures quoted in this README are from the 2026 update (Our World in Data version 2026-05-13).
+## Upkeep
+
+This dataset is updated annually, when FAS publishes new estimates. A GitHub Actions job fetches the FAS data on the 9th of each month. If it changed, the rebuilt data goes to a review branch with an issue, not straight to the main branch, so the dated figures above can be updated and checked first. The job fails, and publishes nothing, if the download is broken, truncated or changes shape.

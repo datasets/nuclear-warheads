@@ -1,20 +1,16 @@
 # Fact check: nuclear-warheads
 
-Claims (README intro, "What stands out", Data, Caveats; PACK.md; the two charts in `charts/`). All from FAS estimates via OWID (dataset version 2026-05-13):
+Claims (README "What stands out", Data table, Caveats; the two `views` in datapackage.json; the charts in `charts/`). All from FAS's Tableau CSVs (retrieved 2026-12-04, archived in `archive/`):
 
-- 2026: world total inventory 12,187; military stockpiles sum 9,745.
-- World total peak: 70,374 in 1986; 2026 is 83% lower (1 - 12,187/70,374 = 82.7%).
-- US + Russia 2026 stockpiles: 3,700 + 4,400 = 8,100, 83% of 9,745 (83.1%).
-- US and Russian military stockpiles together fell by 55,376 from 1986 to 2026 (US 23,317 to 3,700; Russia 40,159 to 4,400).
-- Stockpile sum 9,272 in 2017 is the lowest since 1958 (1958: 8,268); 9,745 in 2026.
-- China 260 (2016) to 620 (2026); India 120 to 190; Pakistan 130 to 170; North Korea 5 to 60.
-- World total 12,121 (2024) to 12,241 (2025): the only year-on-year rise after 1986.
-- 2026 bar chart: Russia 4,400, United States 3,700, China 620, France 290, United Kingdom 225, India 190, Pakistan 170, Israel 90, North Korea 60; South Africa 0 (peak 6 in 1989, 0 from 1990).
+- World total peak 70,374 in 1986 ("about 70,000"); 2026: 12,187 ("about 12,000"), a fall of 82.7% ("more than four-fifths").
+- 2026 military stockpiles sum 9,745 ("roughly 9,700"); Russia 4,400 + US 3,700 = 8,100 = 83.1% ("more than four in five").
+- Stockpile sum low 9,272 in 2017 ("about 9,300"), lowest since 1958 (1958: 8,268); 9,745 in 2026 ("about 9,700").
+- China 260 (2016) to 620 (2026), the largest absolute rise; India 120 to 190, Pakistan 130 to 170, North Korea 5 to 60.
+- World total 12,121 (2024) to 12,241 (2025, "about 12,200"): the only year-on-year rise after 1986.
+- 2026 table: matches `data/forces-latest.csv`; column sums deployed strategic 3,912, nonstrategic 100, reserve 5,733, stockpile 9,745, retired 2,442, total 12,187.
 - World total below the country sum in 7 years: 1967, 1968, 1969, 1976, 1977, 1978, 1980; largest gap 1,295 in 1976.
-- 2026 retired awaiting dismantlement (FAS footnotes, not in the CSVs): Russia 1,020, United States 1,342.
-- Row counts: 820 and 82; years 1945-2026.
-
-Also check: the 2026 values against the FAS table on `archive/fas-status-world-nuclear-forces.html` (transcribed in `archive/fas-2026-table.csv`); the definitions and quotes in the README against that page; the licence statement against `archive/owid-indicator-1229473.metadata.json`; the CSVs against `archive/owid-nuclear-warhead-stockpiles.csv` (unchanged values).
+- Row counts: 820, 82 and 9; years 1945-2026.
+- Source switch: the country and world CSVs are byte-identical to the previous OWID-based build (commit 1179499).
 
 Recompute (run in the dataset root; Node 18+, no dependencies):
 

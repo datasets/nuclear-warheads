@@ -1,0 +1,10 @@
+year,country,iso3,deployed_strategic,deployed_nonstrategic,reserve_nondeployed,military_stockpile,retired,total_inventory
+2026,Russia,RUS,1796,0,2604,4400,1020,5420
+2026,United States,USA,1670,100,1930,3700,1342,5042
+2026,China,CHN,34,0,586,620,,620
+2026,France,FRA,280,0,10,290,80,370
+2026,United Kingdom,GBR,120,0,105,225,,225
+2026,India,IND,12,0,178,190,,190
+2026,Pakistan,PAK,0,0,170,170,,170
+2026,Israel,ISR,0,0,90,90,,90
+2026,North Korea,PRK,0,0,60,60,,60

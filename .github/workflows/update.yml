@@ -1,8 +1,11 @@
-# Re-fetches the FAS nuclear warhead estimates from Our World in Data and rebuilds
-# data/*.csv and charts/*.svg. FAS updates about once a year; this runs monthly
-# (9th, UTC). When the data changed it pushes a review branch and opens an
-# issue instead of committing to main. The build fails, and nothing is pushed,
-# if the source's shape changes or the series gets shorter.
+# Re-fetches the FAS nuclear warhead estimates (CSV from the two Tableau Public
+# dashboards on FAS's Status of World Nuclear Forces page) and rebuilds data/*.csv
+# and charts/*.svg. FAS updates about once a year; this runs monthly (9th, UTC).
+# When the data changed it pushes a review branch and opens an issue instead of
+# committing to main. The Tableau CSV endpoint is undocumented: the fetch fails
+# loudly on any HTTP error, wrong content type or changed header, and the build
+# fails, and nothing is pushed, if the shape changes, the series gets shorter or
+# the two dashboards disagree.
 name: update
 on:
   schedule:
@@ -22,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Fetch FAS estimates via Our World in Data
+      - name: Fetch FAS estimates (Tableau CSV)
         run: node scripts/fetch.mjs
       - name: Build CSVs and charts
         run: node scripts/build.mjs
@@ -41,7 +44,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
           git add data/ charts/ archive/
-          git commit -m "Rebuild from new FAS estimates via OWID (to $(tail -n 1 data/world-total.csv | cut -d, -f1))"
+          git commit -m "Rebuild from new FAS estimates (to $(tail -n 1 data/world-total.csv | cut -d, -f1))"
           git push origin "$branch"
           git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
-          gh issue create --title "New FAS nuclear warhead estimates on $branch" --body "The monthly refresh found changed data from Our World in Data (FAS estimates) and pushed it to \`$branch\`. Before merging: update README.md (intro, What stands out, caveats), the datapackage.json title and description, MIN_LAST_YEAR and the FAS cross-check year in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"
+          gh issue create --title "New FAS nuclear warhead estimates on $branch" --body "The monthly refresh found changed FAS estimates and pushed it to \`$branch\`. Before merging: update README.md (intro, What stands out, caveats), the datapackage.json description and view titles and annotations (year, latest value), and MIN_LAST_YEAR in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"

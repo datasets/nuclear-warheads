@@ -55,7 +55,7 @@ ${ticksX.map((y) => `<text class="muted tick" x="${x(y)}" y="${m.t + h + 20}" te
 <circle class="fill dotring" cx="${x(lastYear)}" cy="${yy(last)}" r="4.5" stroke-width="2"/>
 <text class="ink val" x="${x(lastYear) + 10}" y="${yy(last) - 2}">${fmt(last)}</text>
 <text class="ink2 lab" x="${x(lastYear) + 10}" y="${yy(last) + 14}">${lastYear}</text>
-<text class="muted note" x="${m.l - 40}" y="${H - 28}">Source: Federation of American Scientists (Kristensen, Korda et al.), via Our World in Data. All figures are estimates.</text>
+<text class="muted note" x="${m.l - 40}" y="${H - 28}">Source: Federation of American Scientists (Kristensen, Korda et al.). All figures are estimates.</text>
 <text class="muted note" x="${m.l - 40}" y="${H - 12}">datahub.io/core/nuclear-warheads</text>
 </svg>
 `;
@@ -95,7 +95,7 @@ ${STYLE}
 <line class="base" x1="${m.l}" x2="${m.l}" y1="${m.t - 6}" y2="${yEnd + 6}"/>
 ${body}
 <text class="muted note" x="24" y="${H - 44}">Excludes retired warheads awaiting dismantlement.${dropped.includes("South Africa") ? " South Africa built six warheads and dismantled them (estimated stockpile zero from 1990)." : ""}</text>
-<text class="muted note" x="24" y="${H - 28}">Source: Federation of American Scientists (Kristensen, Korda et al.), via Our World in Data. All figures are estimates.</text>
+<text class="muted note" x="24" y="${H - 28}">Source: Federation of American Scientists (Kristensen, Korda et al.). All figures are estimates.</text>
 <text class="muted note" x="24" y="${H - 12}">datahub.io/core/nuclear-warheads</text>
 </svg>
 `;

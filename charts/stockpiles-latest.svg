@@ -47,6 +47,6 @@
 <path class="fill" d="M128,314H131.6Q135.1,314 135.1,317.5590909090909V328.4409090909091Q135.1,332 131.6,332H128Z"/>
 <text class="ink val" x="143.11818181818182" y="327">60</text>
 <text class="muted note" x="24" y="366">Excludes retired warheads awaiting dismantlement. South Africa built six warheads and dismantled them (estimated stockpile zero from 1990).</text>
-<text class="muted note" x="24" y="382">Source: Federation of American Scientists (Kristensen, Korda et al.), via Our World in Data. All figures are estimates.</text>
+<text class="muted note" x="24" y="382">Source: Federation of American Scientists (Kristensen, Korda et al.). All figures are estimates.</text>
 <text class="muted note" x="24" y="398">datahub.io/core/nuclear-warheads</text>
 </svg>

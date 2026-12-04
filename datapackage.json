@@ -1,27 +1,42 @@
 {
   "name": "nuclear-warheads",
-  "title": "Nuclear Warhead Stockpiles by Country and World Total Inventory, 1945-2026 (Federation of American Scientists)",
-  "description": "Estimated number of nuclear warheads held by each nuclear-armed country every year since 1945 (United States, Russia including the Soviet Union, United Kingdom, France, China, India, Pakistan, Israel, North Korea and South Africa), and the estimated world total inventory, which also counts retired warheads awaiting dismantlement. Country figures are military stockpiles: warheads in the custody of the military and earmarked for use, excluding retired warheads. All figures are estimates: stockpile sizes are national secrets. Source: Federation of American Scientists (Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns and Mackenzie Knight-Boyle), Estimated Global Nuclear Warhead Inventories, as republished by Our World in Data (CC BY 4.0). Updated when FAS and Our World in Data publish new estimates (about once a year).",
+  "title": "Nuclear Warhead Stockpiles by Country",
+  "description": "How many nuclear warheads each country has held every year since 1945. The world's arsenal peaked at about 70,000 in 1986; stockpiles are rising again.",
   "status": "monitored",
-  "keywords": ["nuclear weapons", "nuclear warheads", "arms control", "defence", "FAS", "Nuclear Notebook"],
+  "keywords": [
+    "nuclear weapons",
+    "nuclear warheads",
+    "arms control",
+    "defence",
+    "FAS",
+    "Nuclear Notebook"
+  ],
   "licenses": [
     {
-      "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0 International, as recorded by Our World in Data for the FAS data (origin licence \"CC BY 4.0\"; not marked non-redistributable). The FAS page states no other terms. Cite: Federation of American Scientists (Kristensen, Korda, Norris, Johns and Knight-Boyle), Estimated Global Nuclear Warhead Inventories, 2026; with minor processing by Our World in Data.",
-      "path": "https://creativecommons.org/licenses/by/4.0/"
+      "name": "PDDL-1.0",
+      "title": "Open Data Commons Public Domain Dedication and License 1.0 (for this compilation). FAS states no licence; the figures are factual counts. Credit: Federation of American Scientists (Kristensen, Korda, Johns, Knight-Boyle and Norris).",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/"
     }
   ],
   "sources": [
     {
-      "title": "Federation of American Scientists, Status of World Nuclear Forces 2026 and Estimated Global Nuclear Warhead Inventories (Kristensen, Korda, Norris, Johns and Knight-Boyle)",
+      "title": "Federation of American Scientists, Status of World Nuclear Forces 2026 (Kristensen, Korda, Johns, Knight-Boyle and Norris)",
       "path": "https://fas.org/initiative/status-world-nuclear-forces/"
     },
     {
-      "title": "Our World in Data, Estimated number of nuclear warheads (grapher: nuclear-warhead-stockpiles), FAS data with minor processing, dataset version 2026-05-13",
-      "path": "https://ourworldindata.org/grapher/nuclear-warhead-stockpiles"
+      "title": "FAS, Estimated Global Nuclear Warhead Inventories 1945-2026 (Tableau Public dashboard embedded on the FAS page)",
+      "path": "https://public.tableau.com/views/EstimatedGlobalNuclearWarheadInventories1945-2021/Dashboard1"
+    },
+    {
+      "title": "FAS, Status of World Nuclear Forces 2026 by country (Tableau Public dashboard embedded on the FAS page)",
+      "path": "https://public.tableau.com/views/EstimatedGlobalNuclearWarheadInventories2021/Dashboard1"
     }
   ],
-  "upkeep": { "mode": "living", "refresh": "annual", "workflow": ".github/workflows/update.yml" },
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
+  },
   "resources": [
     {
       "path": "data/stockpiles-by-country.csv",
@@ -31,12 +46,48 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "year", "type": "integer", "description": "Year, 1945 to the latest FAS estimate. FAS's current-year figures describe the start of the year." },
-          { "name": "country", "type": "string", "constraints": { "enum": ["United States", "Russia", "United Kingdom", "France", "China", "India", "Pakistan", "Israel", "North Korea", "South Africa"] }, "description": "Nuclear-armed country. Russia includes the Soviet Union up to 1991." },
-          { "name": "iso3", "type": "string", "description": "ISO 3166-1 alpha-3 code (RUS also covers the Soviet Union)." },
-          { "name": "warheads", "type": "integer", "constraints": { "minimum": 0 }, "description": "Estimated number of warheads in the country's military stockpile: warheads in the custody of the military and earmarked for use, deployed or in reserve. Excludes retired warheads awaiting dismantlement. 0 means none in FAS's estimate (before a country's first weapons, or after South Africa dismantled its arsenal)." }
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year, 1945 to the latest FAS estimate. FAS's current-year figures describe the start of the year."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "United States",
+                "Russia",
+                "United Kingdom",
+                "France",
+                "China",
+                "India",
+                "Pakistan",
+                "Israel",
+                "North Korea",
+                "South Africa"
+              ]
+            },
+            "description": "Nuclear-armed country. Russia includes the Soviet Union up to 1991."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code (RUS also covers the Soviet Union)."
+          },
+          {
+            "name": "warheads",
+            "type": "integer",
+            "constraints": {
+              "minimum": 0
+            },
+            "description": "Estimated number of warheads in the country's military stockpile (FAS's per-country series): warheads in the custody of the military and earmarked for use, deployed or in reserve. Excludes retired warheads awaiting dismantlement. 0 means none in FAS's estimate (FAS leaves years before a country's first weapons blank; South Africa is 0 from 1990)."
+          }
         ],
-        "primaryKey": ["year", "country"]
+        "primaryKey": [
+          "year",
+          "country"
+        ]
       }
     },
     {
@@ -47,11 +98,220 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "year", "type": "integer", "description": "Year, 1945 to the latest FAS estimate." },
-          { "name": "total_inventory", "type": "integer", "constraints": { "minimum": 0 }, "description": "FAS's estimated world total inventory: warheads in military stockpiles plus retired but still intact warheads awaiting dismantlement (OWID entity 'World')." },
-          { "name": "stockpiles_sum", "type": "integer", "constraints": { "minimum": 0 }, "description": "Sum of the ten country military stockpiles in stockpiles-by-country.csv for the year (computed for this dataset). The two series are separate FAS estimates and do not reconcile in every year: in 7 years between 1967 and 1980 the world total is below this sum, so the difference is not a reliable count of retired warheads." }
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year, 1945 to the latest FAS estimate."
+          },
+          {
+            "name": "total_inventory",
+            "type": "integer",
+            "constraints": {
+              "minimum": 0
+            },
+            "description": "FAS's estimated world total inventory ('Total Inventories' in FAS's series): warheads in military stockpiles plus retired but still intact warheads awaiting dismantlement."
+          },
+          {
+            "name": "stockpiles_sum",
+            "type": "integer",
+            "constraints": {
+              "minimum": 0
+            },
+            "description": "Sum of the ten country military stockpiles in stockpiles-by-country.csv for the year (computed for this dataset). The two series are separate FAS estimates and do not reconcile in every year: in 7 years between 1967 and 1980 the world total is below this sum, so the difference is not a reliable count of retired warheads."
+          }
         ],
-        "primaryKey": ["year"]
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/forces-latest.csv",
+      "name": "forces-latest",
+      "title": "Nuclear forces by country in the latest year: deployed, reserve and retired warheads",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the estimate (start of the year); the latest year in the series."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Nuclear-armed country."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "deployed_strategic",
+            "type": "integer",
+            "description": "Warheads deployed on intercontinental missiles and at heavy bomber bases.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "deployed_nonstrategic",
+            "type": "integer",
+            "description": "Warheads deployed on bases with operational short-range delivery systems.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "reserve_nondeployed",
+            "type": "integer",
+            "description": "Warheads not deployed on launchers but in storage.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "military_stockpile",
+            "type": "integer",
+            "description": "Deployed plus reserve: warheads in the custody of the military and earmarked for use. Equals the country's value for this year in stockpiles-by-country.csv.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "retired",
+            "type": "integer",
+            "description": "Retired but still intact warheads awaiting dismantlement. Blank where FAS gives no estimate (all countries except Russia, the United States and France).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "total_inventory",
+            "type": "integer",
+            "description": "Military stockpile plus retired warheads.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "country"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-total",
+      "title": "Nuclear warheads in the world, 1945-2026",
+      "description": "Estimated total inventory, including retired warheads awaiting dismantlement. Source: FAS.",
+      "resourceName": "world-total",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d"
+        },
+        "y": {
+          "tickFormat": ",d",
+          "grid": true,
+          "domain": [
+            0,
+            80000
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "total_inventory",
+            "fill": "#1D6996",
+            "fillOpacity": 0.15,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "total_inventory",
+            "stroke": "#1D6996",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1986,
+                "total_inventory": 70374,
+                "label": "1986 peak: about 70,000"
+              }
+            ],
+            "x": "year",
+            "y": "total_inventory",
+            "text": "label",
+            "dy": -10,
+            "textAnchor": "middle",
+            "fontSize": 12
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "total_inventory": 12187,
+                "label": "2026: about 12,000"
+              }
+            ],
+            "x": "year",
+            "y": "total_inventory",
+            "text": "label",
+            "dy": -40,
+            "textAnchor": "end",
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    {
+      "name": "stockpiles-2026",
+      "title": "Nuclear warhead stockpiles by country, 2026",
+      "description": "Estimated military stockpile (excludes retired warheads). Source: FAS.",
+      "resourceName": "forces-latest",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 110,
+        "x": {
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            5000
+          ]
+        },
+        "y": {
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "military_stockpile",
+            "y": "country",
+            "fill": "#1D6996",
+            "sort": "military_stockpile"
+          },
+          {
+            "type": "text",
+            "x": "military_stockpile",
+            "y": "country",
+            "text": "military_stockpile",
+            "textAnchor": "start",
+            "dx": 4,
+            "fontSize": 12
+          }
+        ]
       }
     }
   ]
