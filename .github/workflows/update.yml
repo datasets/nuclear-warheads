@@ -1,8 +1,8 @@
 # Re-fetches the FAS nuclear warhead estimates (CSV from the two Tableau Public
 # dashboards on FAS's Status of World Nuclear Forces page) and rebuilds data/*.csv
 # and charts/*.svg. FAS updates about once a year; this runs monthly (9th, UTC).
-# When the data changed it pushes a review branch and opens an issue instead of
-# committing to main. The Tableau CSV endpoint is undocumented: the fetch fails
+# When the data changed it passes the data gate (datasets/datapressr) and is committed to main;
+# an issue flags the quoted figures for an agent to update. The Tableau CSV endpoint is undocumented: the fetch fails
 # loudly on any HTTP error, wrong content type or changed header, and the build
 # fails, and nothing is pushed, if the shape changes, the series gets shorter or
 # the two dashboards disagree.
@@ -29,7 +29,8 @@ jobs:
         run: node scripts/fetch.mjs
       - name: Build CSVs and charts
         run: node scripts/build.mjs
-      - name: If the data changed, push a review branch and open an issue
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit to main when the data changed; flag the quoted figures for an agent
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -37,14 +38,10 @@ jobs:
             echo "Data unchanged; nothing to do"
             exit 0
           fi
-          # The README and datapackage.json quote dated figures from the 2026 update,
-          # so new data waits on a branch for review instead of going straight to main.
-          branch="refresh/$(date -u +%Y-%m-%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
           git add data/ charts/ archive/
           git commit -m "Rebuild from new FAS estimates (to $(tail -n 1 data/world-total.csv | cut -d, -f1))"
-          git push origin "$branch"
+          git push origin HEAD:main
           git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
-          gh issue create --title "New FAS nuclear warhead estimates on $branch" --body "The monthly refresh found changed FAS estimates and pushed it to \`$branch\`. Before merging: update README.md (intro, What stands out, caveats), the datapackage.json description and view titles and annotations (year, latest value), and MIN_LAST_YEAR in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"
+          gh issue create --title "nuclear-warheads data refreshed on $(date -u +%F): update the quoted figures" --body "The refresh found changed FAS estimates; the data gate passed and the data is on main. For an agent (no human review needed): update README.md (intro, What stands out, caveats), the datapackage.json description and view titles and annotations (year, latest value), and MIN_LAST_YEAR in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"
