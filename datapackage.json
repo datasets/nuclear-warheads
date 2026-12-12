@@ -1,7 +1,7 @@
 {
   "name": "nuclear-warheads",
   "title": "Nuclear Warhead Stockpiles by Country",
-  "description": "How many nuclear warheads each country has held every year since 1945. The world's arsenal peaked at about 70,000 in 1986; stockpiles are rising again.",
+  "description": "The world's nuclear arsenal peaked at about 70,000 warheads in 1986 and is down to about 12,000, but the warheads kept for use are rising again. Estimated warheads held by each country every year since 1945, from the Federation of American Scientists.",
   "status": "monitored",
   "keywords": [
     "nuclear weapons",
@@ -206,7 +206,7 @@
   "views": [
     {
       "name": "world-total",
-      "title": "Nuclear warheads in the world since 1945",
+      "title": "The world's nuclear arsenal has shrunk by four-fifths since 1986",
       "description": "Estimated total inventory of nuclear warheads, including retired ones awaiting dismantlement. The world's arsenal peaked at about 70,000 in 1986 and has fallen by more than four-fifths, to about 12,000. In 2025 it rose for the first time since 1986.",
       "resourceName": "world-total",
       "specType": "plot",
@@ -289,7 +289,7 @@
     },
     {
       "name": "stockpiles-2026",
-      "title": "Nuclear warhead stockpiles by country, 2026",
+      "title": "Russia and the US hold more than four in five nuclear warheads",
       "description": "Estimated military stockpiles: warheads deployed or held in reserve, excluding retired ones. Russia and the United States hold more than four in five of the roughly 9,700 kept for use; China's 620 is up from 260 in 2016.",
       "resourceName": "forces-latest",
       "specType": "plot",
