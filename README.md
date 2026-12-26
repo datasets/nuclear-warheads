@@ -1,3 +1,5 @@
+The world had about 12,000 nuclear warheads in 2026, down from about 70,000 at the peak in 1986. This dataset gives the number held by each country every year since 1945, as estimated by the Federation of American Scientists (FAS).
+
 ## What stands out
 
 - **The world's arsenal peaked at about 70,000 warheads in 1986.** By 2026 it was down to about 12,000, a fall of more than four-fifths.
@@ -59,4 +61,4 @@ Licence: this compilation is dedicated to the public domain under the [Open Data
 
 ## Upkeep
 
-This dataset is updated annually, when FAS publishes new estimates. A GitHub Actions job fetches the FAS data on the 9th of each month. If it changed, the rebuilt data goes to a review branch with an issue, not straight to the main branch, so the dated figures above can be updated and checked first. The job fails, and publishes nothing, if the download is broken, truncated or changes shape. The view titles and descriptions in `datapackage.json` are hand-written (the 2026 year in the bar view's title, and the figures in both descriptions), so update them on each refresh.
+This dataset is updated annually, when FAS publishes new estimates. A GitHub Actions job fetches the FAS data on the 9th of each month. If it changed and passes the checks, the rebuilt data goes live and the job opens an issue, so that the dated figures above are brought up to date. The job fails, and publishes nothing, if the download is broken, truncated or changes shape. The view titles and descriptions in `datapackage.json` are hand-written (the 2026 year in the bar view's title, and the figures in both descriptions), so update them on each refresh.
