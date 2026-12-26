@@ -6,6 +6,10 @@
 - **China is adding the most.** Its stockpile went from 260 in 2016 to 620 in 2026. India, Pakistan and North Korea are growing too.
 - **In 2025 the world total rose for the first time since 1986**, to about 12,200.
 
+## Stories from this data
+
+- [Is the world building more nuclear weapons again?](https://datahub.io/blog/nuclear-warheads-rising): After 30 years of cuts, the world's military stockpiles of nuclear warheads are about 5% above their 2017 low, and China accounts for about three quarters of the net increase.
+
 ## Data
 
 Estimates from the Federation of American Scientists (FAS), one row per country per year since 1945.
