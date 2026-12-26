@@ -6,7 +6,7 @@ The world had about 12,000 nuclear warheads in 2026, down from about 70,000 at t
 - **Russia and the United States still hold most of them.** Of the roughly 9,700 warheads kept for use in 2026, Russia has 4,400 and the US 3,700: more than four in five.
 - **The warheads kept for use are rising again.** Military stockpiles bottomed out at about 9,300 in 2017, the lowest since 1958, and were back up to about 9,700 by 2026.
 - **China is adding the most.** Its stockpile went from 260 in 2016 to 620 in 2026. India, Pakistan and North Korea are growing too.
-- **The world total is still falling, but slowly**: about 12,200 in 2026, much the same as in 2024. Warheads in military stockpiles, ready for use, are rising again: about 9,750 in 2026, up from 9,300 in 2020. The total falls only because the US and Russia are still taking apart old ones.
+- **The world total has barely moved since 2024.** It was about 12,100 in 2024 and 12,200 in 2026. FAS says it is still declining, more slowly than before, and only because the US and Russia are still taking apart retired warheads.
 
 ## Stories from this data
 
